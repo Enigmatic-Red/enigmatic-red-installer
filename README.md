@@ -7,9 +7,9 @@ still serves its own byte-identical copies.
 
 | File | Bytes | SHA-256 |
 | --- | --- | --- |
-| [`EnigmaticRed-Setup.exe`](EnigmaticRed-Setup.exe) | 8,687,962 | `2228b65013c68ee90b4e4c6879faf48c965cb8df290feaad2e71f8b1ddbb3a2c` |
-| [`enigmatic_red-0.1.0-py3-none-any.whl`](enigmatic_red-0.1.0-py3-none-any.whl) | 570,677 | `32de208419227e3b0bdbe947ce31e39b5c88184b8a4e33298e0c214e970a1cca` |
-| [`SHA256SUMS.txt`](../../releases/download/v0.1.0/SHA256SUMS.txt) | 192 | `fbda05a04388b4fb37fefd4e5ab62601d68e2f727f5d4fc883740b2727ddfa0c` |
+| [`EnigmaticRed-Setup.exe`](EnigmaticRed-Setup.exe) | 8,874,877 | `30b6b5290f62d60d423586820af6948960dd167d1acb99fb3d5ba9ba00ca0c5b` |
+| [`enigmatic_red-0.1.0-py3-none-any.whl`](enigmatic_red-0.1.0-py3-none-any.whl) | 571,175 | `50b1652846afc0851580576dfcdcdca656d1119f37789b602724e2014cf741c3` |
+| [`SHA256SUMS.txt`](../../releases/download/v0.1.0/SHA256SUMS.txt) | 192 | `6cf9e168ab04a5b7357efc9e436a1e3c20ded5e181e5f31cd0e616b653c3f6a1` |
 
 Both are attached to the [v0.1.0 release](../../releases/tag/v0.1.0) as well,
 which is what a download click on the site resolves to. `SHA256SUMS.txt` carries
@@ -77,8 +77,8 @@ sentence becomes a mission's anchor only when the target is a system and is the
 word you typed — not the model's paraphrase — and a phrase that is neither is
 answered as a question, so nothing runs.
 
-The 0.1.0 files above were rebuilt on 2026-11-25 to carry the operator's own
-command line. `command` runs one program with its own arguments as a single
+The 0.1.0 files above were most recently rebuilt on 2026-12-01 to include safe,
+non-executing code drafting. `command` runs one program with its own arguments as a single
 argv, with no shell, and the guard classes the line by the binary it names: an
 `nmap` line is active, while an unregistered or intrusive program stops for the
 `y`/`n` on that exact line, and a pipe, a redirect or a second host is refused
