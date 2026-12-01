@@ -7,9 +7,9 @@ still serves its own byte-identical copies.
 
 | File | Bytes | SHA-256 |
 | --- | --- | --- |
-| [`EnigmaticRed-Setup.exe`](EnigmaticRed-Setup.exe) | 8,116,352 | `217acc0385df57585efa059427e4dd4ce367b3971aca4e783495bb24b2cf7398` |
-| [`enigmatic_red-0.1.0-py3-none-any.whl`](enigmatic_red-0.1.0-py3-none-any.whl) | 538,245 | `218a3a772aabefca66cca39ccb87f62ce2487567d7c32128ff13153d508ec995` |
-| [`SHA256SUMS.txt`](../../releases/download/v0.1.0/SHA256SUMS.txt) | 192 | `eb938dbc9451532fb6dd4733cab3f072ce3b7578bdb23f6686280bb65af24eae` |
+| [`EnigmaticRed-Setup.exe`](EnigmaticRed-Setup.exe) | 8,687,962 | `2228b65013c68ee90b4e4c6879faf48c965cb8df290feaad2e71f8b1ddbb3a2c` |
+| [`enigmatic_red-0.1.0-py3-none-any.whl`](enigmatic_red-0.1.0-py3-none-any.whl) | 570,677 | `32de208419227e3b0bdbe947ce31e39b5c88184b8a4e33298e0c214e970a1cca` |
+| [`SHA256SUMS.txt`](../../releases/download/v0.1.0/SHA256SUMS.txt) | 192 | `fbda05a04388b4fb37fefd4e5ab62601d68e2f727f5d4fc883740b2727ddfa0c` |
 
 Both are attached to the [v0.1.0 release](../../releases/tag/v0.1.0) as well,
 which is what a download click on the site resolves to. `SHA256SUMS.txt` carries
@@ -18,7 +18,8 @@ the one the site serves.
 
 The shipped scope is limited to `localhost` and `127.0.0.1`. The ignored,
 operator-local `config/scope.yaml` is excluded from the wheel, which ships only
-the loopback-only `config/scope.example.yaml` template. The newly supplied transparent rotary-telephone logo (768?768 PNG) is used
+the loopback-only `config/scope.example.yaml` template. The supplied transparent
+rotary-telephone logo (768-by-768 PNG) is used
 byte-for-byte in the Agent UI; a matching multi-resolution Windows icon is
 embedded in the installer and used by its shortcuts. The refreshed responsive
 desktop interface respects reduced-motion preferences.
@@ -83,6 +84,19 @@ argv, with no shell, and the guard classes the line by the binary it names: an
 `y`/`n` on that exact line, and a pipe, a redirect or a second host is refused
 rather than interpreted. In the local Agent UI the same line is typed into the
 run bar and posted to `/api/exec`, which is offered only where a run is allowed.
+
+The Agent UI also gives each completed mission a structured report with
+evidence-backed key points, coverage gaps, a conclusion, and risk hypotheses
+clearly marked as unverified rather than findings. Download it as PDF, DOCX,
+Markdown, or JSON. Host missions may include bounded passive DNS and a
+web/TLS-posture check gated on earlier web evidence.
+
+The chat can draft custom code for benign defensive tasks such as input
+validation, secure configuration, local log analysis, reports, and tests. Its
+prompt directs the model away from malware, exploit code, credential theft,
+evasion, persistence, and exfiltration. A draft is not written to disk or
+executed by the chat; model instructions are not a sandbox, so review code
+before using it.
 
 ## Linux — the wheel (command line)
 
@@ -161,7 +175,7 @@ their digests, and what it could do. In summary:
 
 | Version | Published | What that version did |
 | --- | --- | --- |
-| `v0.1.0` | 2026-11-25 | Corrected stable build under the existing tag: local Ollama by default, configurable OpenAI-compatible providers/endpoints/models, API-key controls, and the same release wheel for Linux CLI. Includes the guarded command feature, loopback-only shipped scope, the supplied installer/UI logo, and a refreshed responsive desktop interface; the files and digests above are this build. |
+| `v0.1.0` | 2026-11-29 (latest asset correction) | Stable build under the existing tag: local Ollama by default, configurable OpenAI-compatible providers/endpoints/models, API-key controls, guarded command execution, structured mission-report exports, and a refreshed responsive Agent UI. The release assets and digests above are the latest corrected pair. |
 | `v0.1.0b5` | 2026-11-23 | Last beta: the `controlled_poc` budget, `red scan` printing every parsed line whole instead of its first token, and console scripts resolved before they run, with `red doctor` reporting a shadowed one. |
 | `v0.1.0b1` | 2026-11-14 | First public beta: the installer, the loopback agent UI, scope and written authorisation before any active assessment, and the audit log. **Unusable now** — its installer pins a wheel the site no longer serves, so it stops at the download. |
 
@@ -169,6 +183,7 @@ The `README.md` and `SHA256SUMS.txt` inside the `v0.1.0b1` and `v0.1.0b5` tags
 are older snapshots: they print sizes and digests from builds that were
 re-uploaded before those tags were cut, and b5's still names an
 `enigmatic_red-0.1.0b4` wheel. A tag cannot be rewritten without moving it, so
-the snapshots stay. Each release's notes carry the numbers that match its
-attached files, read back from GitHub's asset records.
+the snapshots stay. This README's table follows the current `v0.1.0` assets;
+release notes and the attached `SHA256SUMS.txt` are the authoritative numbers
+for every tagged build.
 
